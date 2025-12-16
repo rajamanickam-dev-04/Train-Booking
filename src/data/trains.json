@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Salem SF Express",
+    "source": "Chennai Egmore",
+    "destination": "Salem Junction",
+    "departureTime": "11:55 PM",
+    "arrivalTime": "06:15 AM",
+    "duration": "6h 20m",
+    "price": 140,
+    "type": "Superfast"
+  },
+  {
+    "id": 2,
+    "name": "Vande Bharat Express",
+    "source": "Chennai Egmore",
+    "destination": "Thiruchirapalli Junction",
+    "departureTime": "05:00 AM",
+    "arrivalTime": "08:55 AM",
+    "duration": "3h 55m",
+    "price": 150,
+    "type": "Vande Bharat"
+  },
+  {
+    "id": 3,
+    "name": "Madurai Tejas Express",
+    "source": "Chennai Egmore",
+    "destination": "Madurai Junction",
+    "departureTime": "06:00 AM",
+    "arrivalTime": "12:10 PM",
+    "duration": "6h 10m",
+    "price": 175,
+    "type": "Tejas"
+  },
+  {
+    "id": 4,
+    "name": "Mangaluru Central Express",
+    "source": "Tambaram",
+    "destination": "Coimbatore Junction",
+    "departureTime": "11:50 PM",
+    "arrivalTime": "10:02 AM",
+    "duration": "10h 12m",
+    "price": 175,
+    "type": "Express"
+  },
+  {
+    "id": 5,
+    "name": "Rameshwaram Weekly SF Express",
+    "source": "Chennai Egmore",
+    "destination": "Rameswaram",
+    "departureTime": "08:25 AM",
+    "arrivalTime": "10:30 PM",
+    "duration": "14h 05m",
+    "price": 220,
+    "type": "Superfast Express"
+  },
+  {
+    "id": 6,
+    "name": "Nagercoil Vande Bharat Express",
+    "source": "Tambaram",
+    "destination": "Tirunelveli",
+    "departureTime": "05:22 AM",
+    "arrivalTime": "12:38 PM",
+    "duration": "7h 16m",
+    "price": 195,
+    "type": "Vande Bharat Express"
+  }
+]

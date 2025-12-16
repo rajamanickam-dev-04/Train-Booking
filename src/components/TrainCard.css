@@ -1,0 +1,83 @@
+.train-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.train-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+    border-color: var(--primary);
+}
+
+.train-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1.5rem;
+}
+
+.train-header h3 {
+    margin-bottom: 0.25rem;
+    font-size: 1.25rem;
+}
+
+.train-type {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    background: var(--background);
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+}
+
+.train-price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.train-route {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.route-point {
+    display: flex;
+    flex-direction: column;
+}
+
+.time {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.city {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.route-arrow {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    padding: 0 1rem;
+    color: var(--text-muted);
+}
+
+.duration {
+    font-size: 0.8rem;
+    margin-bottom: 0.25rem;
+}
+
+.line {
+    height: 2px;
+    width: 100%;
+    background: var(--border);
+    margin-bottom: -9px;
+    /* Align with arrow */
+}
+
+.full-width {
+    width: 100%;
+}
